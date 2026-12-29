@@ -106,25 +106,16 @@ const Navbar = () => {
             type="button"
             aria-label="Go to home page"
             onClick={() => router.push("/")}
-            className="flex min-w-0 flex-shrink-0 items-center gap-1 rounded-full pr-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+            className="flex min-w-0 items-center rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             <Image
-              src="/images/logo.png"
+              src="/images/newlogo.png"
               alt="S N Steel Fabrication logo"
-              width={62}
-              height={62}
-              className="h-[50px] w-[50px] object-contain sm:h-[62px] sm:w-[62px]"
+              width={2172}
+              height={724}
+              sizes="(min-width: 640px) 252px, min(52vw, 192px)"
+              className="h-auto w-[52vw] max-w-[192px] object-contain sm:w-[252px] sm:max-w-none"
               priority
-            />
-
-            <Image
-              src="/images/snsf-text.png"
-              alt="S N Steel Fabrication"
-              width={172}
-              height={64}
-              className="h-[48px] w-[132px] object-contain sm:h-[60px] sm:w-[172px]"
-              priority
-              fetchPriority="high"
             />
           </button>
 
